@@ -7,9 +7,12 @@
   <img src="https://komarev.com/ghpvc/?username=mahekshaikh78&label=Profile%20views&color=0e75b6&style=flat" alt="mahekshaikh78" />
 </p>
 
-- 🌱 I’m currently learning **Core web development concepts as a computer engineering student**  
-- 💬 Ask me about **Beginner-friendly frontend development concepts**  
-- 📫 How to reach me: **mahekshaikh878787@gmail.com**  
+- 🌱 I’m currently learning **Core web development concepts as a computer engineering student**
+  
+- 💬 Ask me about **Beginner-friendly frontend development concepts**
+  
+- 📫 How to reach me: **mahekshaikh878787@gmail.com**
+  
 - ⚡ Fun fact: **I can spend hours fixing a single CSS issue**
 
 <h3 align="left">Connect with me:</h3>
